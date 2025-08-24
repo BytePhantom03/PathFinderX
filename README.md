@@ -49,7 +49,7 @@
 Clone the repository and install dependencies:
 
 ```bash
-git clone https://github.com/Jayvasoya1/PathfinderX.git
+git clone https://github.com/BytePhantom03/PathFinderX.git
 cd PathfinderX
 npm install
 npm run dev
